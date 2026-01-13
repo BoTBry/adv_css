@@ -1,0 +1,115 @@
+/*************** Font Edit ****************/
+h1{
+    font-family: 'Open Sans', 'Montserrat', 'Courier New';
+}
+
+h2, h3{
+    font-family: 'Roboto', 'Courier New', Courier;
+}
+
+a{
+    font-family: 'Times New Roman', Times, serif, 'Courier New';
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif, 'Courier New';
+}
+
+/*************** Font Edit ****************/
+
+
+h1{
+    margin: 15px auto;
+    text-align: center;
+}
+
+h1 a{
+    color: black;
+    text-decoration: none;
+}
+
+nav{
+    height: max-content;
+    border-bottom: 1px solid rgb(0, 0, 0, 0.5);
+    border-top: 1px solid rgb(0, 0, 0, 0.5);
+    margin: 15px 0;
+}
+
+nav ul{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    align-self: center;
+    margin: 0;
+    padding: 0;
+    margin-right: 10px;
+    gap: 10px;
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: rgb(0, 0, 0, 0.5);
+    align-self: center;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: max-content 1fr;
+}
+
+article{
+    display: grid;
+    grid-template-columns: minmax(25%, 100px) auto;
+    grid-template-rows: 1fr;
+}
+
+.post-date{
+    text-align: right;
+    margin-top: 10px;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+
+article:nth-last-child(1) .post-content{
+    border-bottom: none;
+}
+
+.post-content{
+    border-bottom: 1px solid rgb(0, 0, 0, 0.5);
+    border-left: 1px solid rgb(0, 0, 0, 0.5);
+}
+
+.post-content h2{
+    text-align: left;
+    margin: 10px 5px 10px 10px;
+}
+
+.post-content h2 a{
+    text-decoration: none;
+    color: rgb(0, 0, 0, 0.5);
+    text-align: left;
+}
+
+figure{
+    margin: 0 auto;
+    width: 100%;
+    justify-items: center;
+    justify-content: center;
+}
+
+figure img{
+    justify-self: center;
+    margin: 0 auto;
+    display: block;
+}
+
+.post-content p{
+    text-align: left;
+    justify-self: start;
+    margin: 10px;
+}
