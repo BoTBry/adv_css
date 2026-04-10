@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "analyze-css": "^2.4.33",
+    "stylelint-config-standard": "^40.0.0"
+  },
+  "dependencies": {
+    "sass": "^1.98.0"
+  }
+}

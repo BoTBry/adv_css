@@ -1,0 +1,33 @@
+@media screen and (max-width: 590px) {
+  nav ul {
+    flex-direction: column;
+    margin: 0;
+    justify-self: stretch;
+  }
+  nav ul li {
+    list-style: none;
+    height: 30px;
+    align-items: center;
+    align-content: center;
+  }
+  article {
+    grid-template-rows: max-content auto;
+    grid-template-columns: 1fr;
+  }
+  .post-date {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+    margin-bottom: 0;
+    padding-bottom: 5px;
+  }
+  .post-content {
+    border-left: none;
+    border-bottom: none;
+    margin-bottom: 10px;
+  }
+  .post-content h2 {
+    margin: 10px 10px;
+  }
+}
+
+
+/*# sourceMappingURL=review-wp-small.css.map */

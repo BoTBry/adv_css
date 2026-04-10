@@ -1,0 +1,6 @@
+
+stylesheet.css
+  [2m2:8[22m  [31m[31m×[39m  Unknown word ground  [2mCssSyntaxError[22m
+
+[31m×[39m 1 problem ([31m1 error[39m, [33m0 warnings[39m)
+
