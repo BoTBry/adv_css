@@ -95,12 +95,18 @@ header .container a.link-github {
   padding: 5px;
   height: 25px;
   background: linear-gradient(to right, #00ff88, #00ccff);
+  transition: background 0.5s, box-shadow, 5s;
   align-items: center;
   text-decoration: none;
   color: #000;
   font-weight: 600;
   border-radius: 10px;
   box-shadow: 0px 0px 6px 1px #4ef19a;
+}
+
+header .container a.link-github:hover {
+  box-shadow: 0px 0px 6px 1px #00ccff;
+  background: linear-gradient(to right, #00ccff, #00ff88);
 }
 
 .link-github span svg {
@@ -137,12 +143,18 @@ nav ul li a {
   padding: 5px 15px;
   height: 25px;
   background: linear-gradient(to right, #00ff88, #00ccff);
+  transition: background 0.5s, box-shadow 0.5s;
   align-items: center;
   text-decoration: none;
   color: #000;
   font-weight: 600;
   border-radius: 10px;
   box-shadow: 0px 0px 6px 1px #4ef19a;
+}
+
+nav ul li a:hover {
+  box-shadow: 0px 0px 6px 1px #00ccff;
+  background: linear-gradient(to right, #00ccff, #00ff88);
 }
 
 main {
@@ -459,12 +471,18 @@ main .container {
   padding: 5px;
   height: 25px;
   background: linear-gradient(to right, #00ff88, #00ccff);
+  transition: background 0.5s, box-shadow 0.5s;
   align-items: center;
   text-decoration: none;
   color: #000;
   font-weight: 600;
   border-radius: 10px;
   box-shadow: 0px 0px 6px 1px #4ef19a;
+}
+
+#guidelines .container:nth-child(1) .link-guidelines:hover {
+  box-shadow: 0px 0px 6px 1px #00ccff;
+  background: linear-gradient(to right, #00ccff, #00ff88);
 }
 
 #guidelines .container:nth-child(1) h3 {
@@ -597,11 +615,18 @@ main .container {
   text-shadow: none;
   text-shadow: 3px 2px 0 #000;
   font-weight: 900;
+  transition: color 0.5s ease, background-color 0.5s ease, text-shadow 0.5s;
   text-decoration: none;
   border: 2px solid;
   border-image: repeating-linear-gradient(45deg, #00ff88 0px, #00ccff 10px, #000 10px, #000 20px) 1;
   background-color: rgba(0, 0, 0, 0.5);
   backdrop-filter: blur(5px);
+}
+
+#contribute #files .container a:hover {
+  color: #000;
+  text-shadow: none;
+  background-color: rgba(230, 241, 236, 0.5);
 }
 
 #contribute .container:nth-child(1) {
@@ -677,11 +702,18 @@ main .container {
   text-shadow: none;
   text-shadow: 3px 2px 0 #000;
   font-weight: 900;
+  transition: color 0.5s ease, background-color 0.5s ease, text-shadow 0.5s;
   text-decoration: none;
   border: 2px solid;
   border-image: repeating-linear-gradient(45deg, #00ff88 0px, #00ccff 10px, #000 10px, #000 20px) 1;
   background-color: rgba(0, 0, 0, 0.5);
   backdrop-filter: blur(5px);
+}
+
+.profile .container a:nth-child(3):hover {
+  color: #000;
+  text-shadow: none;
+  background-color: rgba(230, 241, 236, 0.5);
 }
 
 .profile .container ul {
@@ -781,10 +813,17 @@ main .container {
   text-shadow: 3px 2px 0 #000;
   font-weight: 900;
   text-decoration: none;
+  transition: color 0.5s ease, background-color 0.5s ease, text-shadow 0.5s;
   border: 2px solid;
   border-image: repeating-linear-gradient(45deg, #00ff88 0px, #00ccff 10px, #000 10px, #000 20px) 1;
   background-color: rgba(0, 0, 0, 0.5);
   backdrop-filter: blur(5px);
+}
+
+.link-allstyles:hover {
+  color: #000;
+  text-shadow: none;
+  background-color: rgba(230, 241, 236, 0.5);
 }
 
 .page-footer {
@@ -841,12 +880,18 @@ main .container {
   padding: 5px;
   height: 25px;
   background: linear-gradient(to right, #00ff88, #00ccff);
+  transition: background 0.5s, box-shadow 0.5s;
   align-items: center;
   text-decoration: none;
   color: #000;
   font-weight: 600;
   border-radius: 10px;
   box-shadow: 0px 0px 6px 1px #4ef19a;
+}
+
+.page-footer .container ul li a:hover {
+  box-shadow: 0px 0px 6px 1px #00ccff;
+  background: linear-gradient(to right, #00ccff, #00ff88);
 }
 
 .page-footer .container ul li .link-github svg {
