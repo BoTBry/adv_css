@@ -118,6 +118,8 @@ nav {
   z-index: 1;
   padding: 15px 0;
   width: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
 }
 
 nav ul {
@@ -148,6 +150,11 @@ main {
   margin: 0;
   padding: 0;
   overflow: hidden;
+}
+
+main .container {
+  justify-content: center;
+  justify-items: center;
 }
 
 #about {
@@ -273,6 +280,8 @@ main {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  justify-content: center;
+  justify-items: center;
   justify-self: center;
   border: 2px solid;
   border-image: repeating-linear-gradient(45deg, #00ff88 0px, #00ccff 10px, #000 10px, #000 20px) 1;
@@ -852,6 +861,9 @@ main {
 }
 
 @media screen and (max-width: 770px) {
+  header {
+    height: 70vh;
+  }
   header .container h1::after, header .container h1::before {
     font-size: 1.5em;
   }
