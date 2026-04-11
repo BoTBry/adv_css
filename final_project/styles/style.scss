@@ -934,6 +934,10 @@ main{
 //************ Smaller Screen (770px) ***************//
 @media screen and (max-width: 770px) {
 
+    header{
+        height: 70vh;
+    }
+
     header .container h1::after, header .container h1::before{
         font-size: 1.5em;
     }
