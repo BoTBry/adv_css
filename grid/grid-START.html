@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Bootstrappy Grid with CSS Variables!</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+
+<body>
+
+  <div class="grid">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+    <div class="item">4</div>
+  </div>
+
+    <div class="grid2" style="--cols: 10;">
+      <div class="item2">1</div>
+      <div class="item2" style="--span: 7;">
+
+        <div class="grid2 inner" style="--cols: 9;">
+          <div class="item2">1</div>
+          <div class="item2">2</div>
+        </div>
+
+      </div>
+      <div class="item2">3</div>
+      <div class="item2">4</div>
+    
+    </div>
+
+  <style>
+    body{
+      background: linear-gradient(to right,rgb(241, 67, 96), purple)
+    }
+    .grid {
+      display: grid;
+      grid-template: repeat(4, 1fr) / 1fr;
+      width: 80%;
+      max-width: 500px;
+      justify-content: center;
+      justify-self: center;
+    }
+
+    .item{
+      background-color: orange;
+      width: 100%;
+      justify-content: center;
+      justify-items: center;
+      text-align: center;
+      border: 2px solid #000;
+    }
+
+    .grid2{
+      display: grid;
+      margin-top: 30px;
+      grid-gap: 20px;
+      width: 80%;
+      align-items: center;
+      align-self: center;
+      justify-self: center;
+      grid-template-columns: repeat(var(--cols,12), minmax(0, 1fr));
+    }
+
+    .item2{
+      min-width: 0;
+      background-color: orange;
+      width: 100%;
+      height: 100%;
+      justify-content: center;
+      justify-items: center;
+      text-align: center;
+      --span: 1;
+      grid-column: span var(--span)
+    }
+  </style>
+
+</body>
+
+</html>
